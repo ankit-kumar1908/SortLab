@@ -1,0 +1,22 @@
+export const data:Record<string,[string,string,string,string,string,string]>={
+Bubble:['Foundations','Compare neighbors and swap out-of-order pairs. Each pass moves the largest remaining value to the end.','n','n²','n²','1'],
+Selection:['Foundations','Find the smallest remaining element, then swap it into the next available position.','n²','n²','n²','1'],
+Insertion:['Foundations','Grow a sorted prefix by moving each new element left until it fits.','n','n²','n²','1'],
+Merge:['Divide & conquer','Split the array into halves, recursively sort them, then merge the sorted halves.','n log n','n log n','n log n','n'],
+Quick:['Divide & conquer','Choose the last element as pivot; partition smaller elements left, then recursively sort both sides.','n log n','n log n','n²','n'],
+Heap:['Efficient','Build a max heap, repeatedly extract its maximum and restore the heap property.','n','n log n','n log n','1'],
+Shell:['Efficient','Perform insertion passes on elements separated by shrinking gaps.','n log n','gap-dependent','n²','1'],
+Counting:['Distribution','Count occurrences of each integer and reconstruct the array in increasing order.','n+k','n+k','n+k','k'],
+Radix:['Distribution','Distribute values by successive decimal digits, preserving order within each bucket. Offset negatives first.','d(n+10)','d(n+10)','d(n+10)','n+10'],
+Bucket:['Distribution','Distribute numbers into value ranges, insertion-sort each bucket, then concatenate.','n','n expected','n²','n'],
+Cocktail:['Foundations','Alternate forward and backward bubble passes to move extremes to both ends.','n','n²','n²','1'],
+Comb:['Efficient','Compare elements across a shrinking gap, finishing with adjacent comparisons.','n log n','gap-dependent','n²','1'],
+Gnome:['Foundations','Walk forward when neighbors are ordered; otherwise swap and step back.','n','n²','n²','1'],
+'Odd-even':['Foundations','Alternate even-index and odd-index adjacent comparisons until no swaps occur.','n','n²','n²','1'],
+Pancake:['Specialized','Locate the maximum of the unsorted prefix and move it into position using prefix reversals.','n²','n²','n²','1'],
+Cycle:['Specialized','Calculate each value’s destination rank and rotate cycles, minimizing array writes.','n²','n²','n²','1'],
+'Binary insertion':['Efficient','Use binary search to locate the insertion point, then shift elements right.','n log n','n²','n²','1'],
+'Double selection':['Foundations','Select both minimum and maximum each pass and place them at opposite ends.','n²','n²','n²','1'],
+Exchange:['Foundations','Compare each position with every later position, exchanging values when out of order.','n²','n²','n²','1'],
+Stooge:['Divide & conquer','Compare endpoints, then recursively sort overlapping two-thirds ranges three times.','n^2.71','n^2.71','n^2.71','log n']
+}
